@@ -3,8 +3,9 @@
   "description": "I show you your PRs in System tray",
   "uuid": "PR-Butler@kronleuchter",
   "shell-version": [
+    "50",
     "51"
   ],
-  "version": "0.0.1",
+  "version": "0.0.2",
   "settings-schema": "org.gnome.shell.extensions.pr-butler"
 }
